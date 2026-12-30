@@ -1,5 +1,5 @@
 ---
-title: "Games & Toys"
+title: "Demos & Experiments"
 subtitle: "sudo-cthulhufhtagn"
 header: true
 footer: false
@@ -38,6 +38,11 @@ services:
   - name: "Card games"
     icon: "fas fa-dice"
     items:
+      - name: "Dungeon Draft"
+        subtitle: "Card drafting against 1–4 bots or friends online, with a Rust engine running in your browser."
+        tag: "game"
+        url: "https://dungeon-draft-main.pages.dev"
+        target: "_blank"
       - name: "Flip 7"
         subtitle: "Push-your-luck flip game — pass-and-play or online over WebRTC, installable as a PWA."
         tag: "game"
@@ -57,11 +62,6 @@ services:
         subtitle: "Set-collection card game for 2–4 players. Play bots, or host a room with a 4-letter code or QR."
         tag: "game"
         url: "https://sudo-cthulhufhtagn.github.io/critter-club/"
-        target: "_blank"
-      - name: "Dungeon Draft"
-        subtitle: "Card drafting against 1–4 bots or friends online, with a Rust engine running in your browser. Russian UI."
-        tag: "game"
-        url: "https://dungeon-draft-main.pages.dev"
         target: "_blank"
 
   - name: "Video calls"
