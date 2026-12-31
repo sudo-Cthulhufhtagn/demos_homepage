@@ -1,0 +1,42 @@
+---
+title: "Flip 7 UI Experiment"
+subtitle: "Compare the baseline with variants A–C"
+
+links:
+  - name: "Back to home"
+    icon: "fas fa-arrow-left"
+    url: "#"
+
+message:
+  title: "How to playtest"
+  content: >-
+    Use your phone, held upright. Play Main / baseline first, then try each variant
+    with the same number of players and for about the same time.
+    Note whether you can read the cards, tell whose turn it is, tap controls
+    comfortably and follow the scoring.
+    These are temporary previews and may stop working at any time.
+
+services:
+  - name: "Baseline"
+    icon: "fas fa-flag"
+    items:
+      - name: "Main / baseline"
+        subtitle: "Start here"
+        url: "https://flip7-cf.ephemeral-tester.workers.dev"
+        target: "_blank"
+
+  - name: "Variants"
+    icon: "fas fa-mobile-alt"
+    items:
+      - name: "Variant A"
+        subtitle: "Temporary preview"
+        url: "https://pr-4-flip7-cf.ephemeral-tester.workers.dev"
+        target: "_blank"
+      - name: "Variant B"
+        subtitle: "Temporary preview"
+        url: "https://pr-2-flip7-cf.ephemeral-tester.workers.dev"
+        target: "_blank"
+      - name: "Variant C"
+        subtitle: "Temporary preview"
+        url: "https://pr-3-flip7-cf.ephemeral-tester.workers.dev"
+        target: "_blank"

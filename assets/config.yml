@@ -6,6 +6,11 @@ footer: false
 columns: "auto"
 connectivityCheck: false
 
+links:
+  - name: "Flip 7 UI Experiment"
+    icon: "fas fa-flask"
+    url: "#flip7-ui"
+
 colors:
   light:
     highlight-primary: "#3367d6"
